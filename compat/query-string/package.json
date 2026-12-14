@@ -1,0 +1,9 @@
+{
+  "name": "@radref/query-string-compat",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.cjs",
+  "dependencies": {
+    "query-string-modern": "npm:query-string@^9.5.1"
+  }
+}
